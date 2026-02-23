@@ -1,0 +1,128 @@
+/* Ionic CSS Variables */
+:root {
+  /* Primary Colors */
+  --ion-color-primary: #FF6B6B;
+  --ion-color-primary-rgb: 255, 107, 107;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #e05e5e;
+  --ion-color-primary-tint: #ff7a7a;
+
+  /* Secondary Colors */
+  --ion-color-secondary: #4ECDC4;
+  --ion-color-secondary-rgb: 78, 205, 196;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #45b5ac;
+  --ion-color-secondary-tint: #60d4cc;
+
+  /* Background */
+  --ion-background-color: #1a1a2e;
+  --ion-background-color-rgb: 26, 26, 46;
+
+  /* Surface */
+  --ion-item-background: #16213e;
+  --ion-card-background: #16213e;
+  --ion-toolbar-background: #1a1a2e;
+  --ion-tab-bar-background: #1a1a2e;
+
+  /* Text */
+  --ion-text-color: #ffffff;
+  --ion-text-color-rgb: 255, 255, 255;
+
+  /* Border */
+  --ion-border-color: #2a2a4e;
+
+  /* Danger */
+  --ion-color-danger: #ff6b6b;
+  --ion-color-danger-rgb: 255, 107, 107;
+
+  /* Success */
+  --ion-color-success: #4ecdc4;
+  --ion-color-success-rgb: 78, 205, 196;
+
+  /* Warning */
+  --ion-color-warning: #ffe66d;
+  --ion-color-warning-rgb: 255, 230, 109;
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ion-background-color: #1a1a2e;
+    --ion-background-color-rgb: 26, 26, 46;
+  }
+}
+
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Custom Scrollbar */
+ion-content {
+  --background: var(--ion-background-color);
+}
+
+/* Card Styles */
+ion-card {
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Button Styles */
+ion-button {
+  --border-radius: 8px;
+}
+
+/* Input Styles */
+ion-input, ion-searchbar {
+  --background: #16213e;
+  --color: #ffffff;
+}
+
+/* Tab Bar */
+ion-tab-bar {
+  --background: #1a1a2e;
+  --border: 1px solid #2a2a4e;
+}
+
+ion-tab-button {
+  --color: #a0a0a0;
+  --color-selected: #FF6B6B;
+}
+
+/* Header */
+ion-header {
+  --background: #1a1a2e;
+  --border-color: #2a2a4e;
+}
+
+ion-title {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* List */
+ion-list {
+  background: transparent;
+}
+
+ion-item {
+  --background: #16213e;
+  --color: #ffffff;
+  --border-color: #2a2a4e;
+}
+
+/* Skeleton */
+ion-skeleton-text {
+  --background: #2a2a4e;
+}
